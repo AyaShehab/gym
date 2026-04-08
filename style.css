@@ -1,0 +1,530 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    
+
+}
+.container{
+    margin: 80px 80px 80px 80px;
+}
+
+.title h1{
+    font-size: 4rem;
+     color: #040220;
+    font-weight: 700;
+}
+.title p{
+    font-size: 1.2rem;
+    color: #555;
+   
+    font-weight: 400;
+}
+
+#button1{
+    margin-top: 45px;
+    margin-right: 10px;
+    color: white;
+    background-color: black;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 8px;
+    height: 65px;
+    width: 40%;
+}
+#button2{
+        margin-top: 45px;
+      font-weight: 600;
+      font-size: 1rem;
+    color: #555;
+    background-color: white;
+    border: 2px;
+    border-style: solid;
+    border-color: #a5a3a3;
+    border-radius: 8px;
+    width: 40%;
+    height: 65px;
+
+}
+.title{
+    float: left;
+    width: 45%;
+}
+.heroImg{
+    float: right;
+   
+    width: 35%;
+    height: 70%;
+    background-image: url(hero-section-img.png);
+    background-position: center;
+    background-size: cover;
+    border: none;
+    border-radius: 15px;
+}
+.heroSection::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.heroSection{
+    margin-bottom: 150px;
+}
+
+.titleWhy h1{
+    text-align: center;
+    font-weight: 700;
+     font-size: 2.3rem;
+     color: #111111;
+}
+.titleWhy p{
+     font-size: 1.2rem;
+    color: #555;
+   text-align: center;
+    margin: 15px auto;
+   display: block;
+   line-height: 1.6;
+    font-weight: 400;
+    max-width: 700px;
+}
+.titleWhy{
+    margin-bottom: 50px;
+}
+.cardOne{
+    float: left;
+    width: 30%;
+    margin-right: 3.33%;
+    height: 250px;
+    background-color: rgb(163, 202, 202);
+    text-align: center;
+    border: none;
+    border-radius: 15px;
+    box-sizing: border-box; 
+}
+.cardOne #iconOne{
+    width: 25px;
+    height: 25px;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 20px;
+    border-style: solid;
+    border-color: rgb(36, 36, 170);
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.innerIconOne {
+    width: 31px;
+    height: 31px;
+    border-radius: 8px;
+    background-color: white;
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.cardOne h4{
+     text-align: center;
+    font-weight: 700;
+     font-size: 1.4rem;
+     margin-bottom: 20px;
+    
+}
+.cardOne p{
+       font-size: 1rem;
+    color: #333232;
+   text-align: center;
+    font-weight: 400;
+    
+}
+.cardTwo{
+   float: left;
+    width: 30%;
+    margin-right: 3.33%;
+    height: 250px;
+    background-color: rgb(144, 173, 173);
+    text-align: center;
+     border: none;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+.cardTwo #iconTwo{
+    width: 25px;
+    height: 25px;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 20px;
+    border-style: solid;
+    border-color: rgb(50, 134, 102);
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.innerIconTwo {
+    width: 33px;
+    height: 33px;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.cardTwo h4{
+     text-align: center;
+    font-weight: 700;
+     font-size: 1.4rem;
+     margin-bottom: 20px;
+    
+}
+.cardTwo p{
+       font-size: 1rem;
+    color: #333232;
+   text-align: center;
+    font-weight: 400;
+    
+}
+.cardThree{
+    float: left;
+    width: 30%;
+   
+    height: 250px;
+    background-color: rgb(182, 190, 190);
+    text-align: center;
+     border: none;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+.cardThree #iconThree{
+    width: 25px;
+    height: 25px;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 20px;
+    border-style: solid;
+    border-color: rgb(161, 36, 151);
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.innerIconThree {
+    width: 31px;
+    height: 31px;
+    border-radius: 5px;
+    background-color: white;
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.cardThree h4{
+     text-align: center;
+    font-weight: 700;
+     font-size: 1.4rem;
+     margin-bottom: 20px;
+    
+}
+.cardThree p{
+       font-size: 1rem;
+    color: #333232;
+   text-align: center;
+    font-weight: 400;
+    
+}
+.whyChoose::after{
+    content: "";
+    display: block;
+    clear: both; 
+}
+.more{
+    margin-top: 60px;
+}
+.moreImg{
+    background-image: url(why-choose-us.png);
+    background-position: center;
+    background-size: cover;
+    float: left;
+    width: 45%;
+    height: 50%;
+    margin-right: 40px;
+    border: none;
+    border-radius: 15px;
+}
+.titleMore{
+    float: left;
+    width: 45%;
+}
+.titleMore h3{
+      font-weight: 700;
+     font-size: 2rem;
+     
+}
+.oneBorder{
+     border-left: 6px solid #111111;
+     padding-left: 15px;
+ 
+}
+.oneBorder h5{
+     font-weight: 700;
+     font-size: 1.4rem;
+     margin-top: 20px;
+}
+.oneBorder p{
+        font-size: 1rem;
+    color: #333232;
+    margin-top: 20px;
+   
+    font-weight: 400;
+}
+.more::after{
+    content: "";
+    display: block;
+    clear: both; 
+}
+.titleMember h1{
+      font-weight: 700;
+     font-size: 2rem;
+     
+}
+.titleMember p{
+        font-size: 1rem;
+    color: #575454;
+    margin-top: 20px;
+   
+    font-weight: 400;
+}
+.titleMember{
+    text-align: center;
+    margin-bottom: 70px;
+    
+}
+.ourMember{
+    margin-top: 100px;
+}
+.cards {
+    width: 100%;
+}
+.cards::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.card {
+    float: left;
+    width: 30%;
+    margin-right: 5%;
+    padding: 30px;
+    border-radius: 16px;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+}
+.card:last-child {
+    margin-right: 0;
+}
+.card img {
+    float: left;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+.card span {
+    display: block;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+.card .pOne {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+.card .pTwo {
+    clear: both;
+    line-height: 1.6;
+    color: #334155;
+}
+.numbers{
+    background-color: #f1f5f9;
+    margin-top: 60px;
+    border: none;
+    border-radius: 15px;
+
+}
+.number {
+    float: left;
+    width: 20%;
+    margin-right: 2%;
+    padding: 20px;
+    text-align: center;
+
+}
+.number:last-child {
+    margin-right: 0;
+}
+.numbers::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.number span{
+     display: block;
+    font-weight: 600;
+    font-size: 2rem;
+    margin-bottom: 5px; 
+}
+.number p{
+    
+    color: #334155; 
+}
+.registeration{
+    margin-top: 90px;
+   
+    
+}
+.registerTitle h1{
+    font-weight: 700;
+     font-size: 2rem;
+     text-align: center;
+    
+}
+.registerTitle p{
+    font-weight: 400;
+     font-size: 1.3rem;
+     text-align: center;
+    color: #283444;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6; 
+    margin-top: 20px;
+    
+}
+.details {
+    width: 60%;
+    margin: 0 auto;
+}
+.details form input,
+.details form select {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 0 15px;
+    margin-bottom: 10px;
+}
+.details form label{
+    display: block;
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: #181f29;
+    margin-bottom: 8px;
+    margin-top: 20px;
+
+}
+
+.half {
+    float: left;
+    width: 48%;
+}
+
+.half:first-child {
+    margin-right: 4%;
+}
+
+.half input {
+    width: 100%;
+}
+.clear{
+    clear: both;
+}
+#fitness{
+    height: 100px;
+}
+.details form button{
+    display: block;
+    background-color: black;
+    color: white;
+      font-weight: 500;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 20px;
+    height: 50px;
+
+}
+
+.details form p{
+    text-align: center;
+    color: #334155;
+    margin-top: 20px;
+}
+.footer{
+     background-color: #0b1a2b;
+    color: #cbd5e1;
+    padding: 60px 80px;
+}
+.fitCore , .quickLinks , .contact{
+    float: left;
+    width:30% ;
+    
+}
+.fitCore , .quickLinks{
+    margin-right: 5%;
+}
+.clear{
+    clear: both;
+}
+.fitCore h2 ,.quickLinks h2 , .contact h2{
+    color: white;
+}
+.fitCore p ,.quickLinks p , .contact p{
+       color: #94a3b8;
+       margin-top: 20px;
+       margin-bottom: 20px;
+             font-weight: 300;
+    font-size: 1.2rem;
+}
+.fitCore a, .quickLinks a , .contact a{
+    color: #94a3b8;
+    text-decoration: none;
+}
+.fitCore a{
+    margin-right: 5px;
+   
+}
+.quickLinks a{
+    display: block;
+    margin-top: 25px;
+}
+.contact h5{
+    margin-top: 15px;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: #a0b0c7;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.footer p{
+     color: #94a3b8;
+     margin-top: 25px;
+     display: inline;
+     margin-right: 500px;
+     
+}
+.links a{
+     color: #94a3b8;
+    text-decoration: none;
+  
+    margin-right: 25px;
+    margin-top: 25px;
+}
+.links{
+    display: inline;
+}
